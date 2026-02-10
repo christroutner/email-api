@@ -6,9 +6,6 @@
 import chai from 'chai'
 import sinon from 'sinon'
 
-// Locally global variables.
-const assert = chai.assert
-
 // Mocking data libraries.
 import * as contactMocks from '../mocks/contact-mocks.js'
 import { mockSendMailResult } from '../mocks/nodemailer-mocks.js'
@@ -18,6 +15,9 @@ import Contact from '../../../src/entities/contact.js'
 
 // Unit under test
 import SendEmailUseCase from '../../../src/use-cases/send-email.js'
+
+// Locally global variables.
+const assert = chai.assert
 
 describe('#send-email.js', () => {
   let sandbox
