@@ -1,3 +1,7 @@
+// Load .env before reading any process.env values.
+// This must be the first import so that dotenv runs before common.js evaluates.
+import 'dotenv/config'
+
 import common from './env/common.js'
 
 import development from './env/development.js'

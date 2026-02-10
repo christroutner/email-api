@@ -6,16 +6,12 @@
 // npm libraries
 import express from 'express'
 import cors from 'cors'
-import dotenv from 'dotenv'
 import { fileURLToPath } from 'url'
 
 // Local libraries
 import config from '../src/config/index.js'
 import Controllers from '../src/controllers/index.js'
 import wlogger from '../src/adapters/wlogger.js'
-
-// Load environment variables
-dotenv.config()
 
 class Server {
   constructor () {
