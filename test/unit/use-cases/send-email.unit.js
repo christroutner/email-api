@@ -42,6 +42,7 @@ describe('#send-email.js', () => {
   describe('#constructor', () => {
     it('should throw error if adapters is not provided', () => {
       try {
+        // eslint-disable-next-line no-unused-vars
         const testUut = new SendEmailUseCase({})
         assert.equal(true, false, 'unexpected result')
       } catch (err) {
@@ -51,6 +52,7 @@ describe('#send-email.js', () => {
 
     it('should throw error if nodemailer adapter is not provided', () => {
       try {
+        // eslint-disable-next-line no-unused-vars
         const testUut = new SendEmailUseCase({ adapters: {} })
         assert.equal(true, false, 'unexpected result')
       } catch (err) {

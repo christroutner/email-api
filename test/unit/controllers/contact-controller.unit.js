@@ -60,6 +60,7 @@ describe('#contact-controller.js', () => {
   describe('#constructor', () => {
     it('should throw error if adapters is not provided', () => {
       try {
+        // eslint-disable-next-line no-unused-vars
         const testUut = new ContactRESTControllerLib({ useCases: mockUseCases })
 
         assert.equal(true, false, 'unexpected result')
@@ -70,6 +71,7 @@ describe('#contact-controller.js', () => {
 
     it('should throw error if useCases is not provided', () => {
       try {
+        // eslint-disable-next-line no-unused-vars
         const testUut = new ContactRESTControllerLib({ adapters: mockAdapters })
 
         assert.equal(true, false, 'unexpected result')
